@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms ros_bridge_agentic_robotics_reentrancy_blocked
+#print axioms ros_bridge_agentic_robotics_underpaid_rejected
+#print axioms ros_bridge_agentic_robotics_zero_owner_rejected
+#print axioms ros_bridge_agentic_robotics_mint_preserves_cap
+#print axioms ros_bridge_agentic_robotics_mint_conserves_supply_diff
+end LeanVerify
